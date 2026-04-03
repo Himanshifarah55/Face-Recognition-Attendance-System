@@ -1,0 +1,12 @@
+# Ignore system files
+__pycache__/
+*.pyc
+
+# Ignore large image dataset (optional)
+images/
+
+# Ignore logs
+attendance.csv
+
+# VS Code
+.vscode/
